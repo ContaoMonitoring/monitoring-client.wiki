@@ -1,5 +1,6 @@
 This is an incomplete list of needed additional sensors:
 
 - [ ] read content from log files
-- [ ] send last integrity check result
-- [ ] send installed extensions
+- [ ] read last integrity check result
+- [ ] read installed extensions
+- [ ] read data from https certificate (via Kirsten Roschanski)
